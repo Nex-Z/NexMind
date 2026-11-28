@@ -1,0 +1,395 @@
+{
+ "now": 1795096855086,
+ "cases": [
+  [
+   "America/New_York",
+   "in 5 minutes",
+   1795097155086
+  ],
+  [
+   "America/New_York",
+   "in 1h30m",
+   1795102255086
+  ],
+  [
+   "America/New_York",
+   "after half an hour",
+   1795098655086
+  ],
+  [
+   "America/New_York",
+   "in 1 hour from now",
+   1795100455086
+  ],
+  [
+   "America/New_York",
+   "3 days from now",
+   1795356055086
+  ],
+  [
+   "America/New_York",
+   "friday 9am",
+   1795183200000
+  ],
+  [
+   "America/New_York",
+   "9am friday",
+   1795183200000
+  ],
+  [
+   "America/New_York",
+   "tomorrow at 4 pm",
+   1795208400000
+  ],
+  [
+   "America/New_York",
+   "4 p.m. tomorrow",
+   1795208400000
+  ],
+  [
+   "America/New_York",
+   "this evening",
+   1795129200000
+  ],
+  [
+   "America/New_York",
+   "next thu",
+   1795701600000
+  ],
+  [
+   "America/New_York",
+   "at 16",
+   1795122000000
+  ],
+  [
+   "America/New_York",
+   "13",
+   1795111200000
+  ],
+  [
+   "America/New_York",
+   "Thu 8:00",
+   1795698000000
+  ],
+  [
+   "America/New_York",
+   "2026-11-21T09:00Z",
+   1795251600000
+  ],
+  [
+   "America/New_York",
+   "2026-11-21T09:00:03.123+0530",
+   1795231803000
+  ],
+  [
+   "America/New_York",
+   "2026-11-21T09:00",
+   1795269600000
+  ],
+  [
+   "America/New_York",
+   "2026-03-08 02:30",
+   1772955000000
+  ],
+  [
+   "America/New_York",
+   "2026-11-01 01:30",
+   1793511000000
+  ],
+  [
+   "America/New_York",
+   "2026-03-29 02:30",
+   1774765800000
+  ],
+  [
+   "America/New_York",
+   "2026-10-25 02:30",
+   1792909800000
+  ],
+  [
+   "America/New_York",
+   "2026-13-01T09:00",
+   null
+  ],
+  [
+   "America/New_York",
+   "soon",
+   null
+  ],
+  [
+   "America/New_York",
+   "unexpected fri",
+   null
+  ],
+  [
+   "America/New_York",
+   "friday 13pm",
+   null
+  ],
+  [
+   "America/New_York",
+   "25:00",
+   null
+  ],
+  [
+   "Europe/Berlin",
+   "in 5 minutes",
+   1795097155086
+  ],
+  [
+   "Europe/Berlin",
+   "in 1h30m",
+   1795102255086
+  ],
+  [
+   "Europe/Berlin",
+   "after half an hour",
+   1795098655086
+  ],
+  [
+   "Europe/Berlin",
+   "in 1 hour from now",
+   1795100455086
+  ],
+  [
+   "Europe/Berlin",
+   "3 days from now",
+   1795356055086
+  ],
+  [
+   "Europe/Berlin",
+   "friday 9am",
+   1795161600000
+  ],
+  [
+   "Europe/Berlin",
+   "9am friday",
+   1795161600000
+  ],
+  [
+   "Europe/Berlin",
+   "tomorrow at 4 pm",
+   1795186800000
+  ],
+  [
+   "Europe/Berlin",
+   "4 p.m. tomorrow",
+   1795186800000
+  ],
+  [
+   "Europe/Berlin",
+   "this evening",
+   1795107600000
+  ],
+  [
+   "Europe/Berlin",
+   "next thu",
+   1795680000000
+  ],
+  [
+   "Europe/Berlin",
+   "at 16",
+   1795100400000
+  ],
+  [
+   "Europe/Berlin",
+   "13",
+   1795176000000
+  ],
+  [
+   "Europe/Berlin",
+   "Thu 8:00",
+   1795676400000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-11-21T09:00Z",
+   1795251600000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-11-21T09:00:03.123+0530",
+   1795231803000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-11-21T09:00",
+   1795248000000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-03-08 02:30",
+   1772933400000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-11-01 01:30",
+   1793493000000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-03-29 02:30",
+   1774747800000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-10-25 02:30",
+   1792888200000
+  ],
+  [
+   "Europe/Berlin",
+   "2026-13-01T09:00",
+   null
+  ],
+  [
+   "Europe/Berlin",
+   "soon",
+   null
+  ],
+  [
+   "Europe/Berlin",
+   "unexpected fri",
+   null
+  ],
+  [
+   "Europe/Berlin",
+   "friday 13pm",
+   null
+  ],
+  [
+   "Europe/Berlin",
+   "25:00",
+   null
+  ],
+  [
+   "Asia/Kolkata",
+   "in 5 minutes",
+   1795097155086
+  ],
+  [
+   "Asia/Kolkata",
+   "in 1h30m",
+   1795102255086
+  ],
+  [
+   "Asia/Kolkata",
+   "after half an hour",
+   1795098655086
+  ],
+  [
+   "Asia/Kolkata",
+   "in 1 hour from now",
+   1795100455086
+  ],
+  [
+   "Asia/Kolkata",
+   "3 days from now",
+   1795356055086
+  ],
+  [
+   "Asia/Kolkata",
+   "friday 9am",
+   1795145400000
+  ],
+  [
+   "Asia/Kolkata",
+   "9am friday",
+   1795145400000
+  ],
+  [
+   "Asia/Kolkata",
+   "tomorrow at 4 pm",
+   1795170600000
+  ],
+  [
+   "Asia/Kolkata",
+   "4 p.m. tomorrow",
+   1795170600000
+  ],
+  [
+   "Asia/Kolkata",
+   "this evening",
+   1795091400000
+  ],
+  [
+   "Asia/Kolkata",
+   "next thu",
+   1795663800000
+  ],
+  [
+   "Asia/Kolkata",
+   "at 16",
+   1795170600000
+  ],
+  [
+   "Asia/Kolkata",
+   "13",
+   1795159800000
+  ],
+  [
+   "Asia/Kolkata",
+   "Thu 8:00",
+   1795660200000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-11-21T09:00Z",
+   1795251600000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-11-21T09:00:03.123+0530",
+   1795231803000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-11-21T09:00",
+   1795231800000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-03-08 02:30",
+   1772917200000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-11-01 01:30",
+   1793476800000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-03-29 02:30",
+   1774731600000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-10-25 02:30",
+   1792875600000
+  ],
+  [
+   "Asia/Kolkata",
+   "2026-13-01T09:00",
+   null
+  ],
+  [
+   "Asia/Kolkata",
+   "soon",
+   null
+  ],
+  [
+   "Asia/Kolkata",
+   "unexpected fri",
+   null
+  ],
+  [
+   "Asia/Kolkata",
+   "friday 13pm",
+   null
+  ],
+  [
+   "Asia/Kolkata",
+   "25:00",
+   null
+  ]
+ ]
+}
